@@ -17,12 +17,16 @@ Have docker installed and all settings configured so your terminal can run docke
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
-   cd your-repo
+   git clone https://github.com/Y3N-Y3N/myShelf.git
+   cd myShelf
    ```
-2. Copy the example environment file and add your Neon PostgreSQL URL:
+2. Add your Neon PostgreSQL URL to .env file:
    ```bash
-   cp .env.example .env
+   # Backend
+    DATABASE_URL=postgresql://postgres:YOUR_PASSWORD@localhost:5432/MyShelf
+
+    # Frontend
+    NEXT_PUBLIC_API_URL=http://localhost:8000
    ```
 3. Start the application:
    ```bash
