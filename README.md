@@ -8,7 +8,8 @@ A social networking / book recommendation app which aims to demonstrate my integ
 - External APIS: [OpenLibrary API](https://openlibrary.org/developers/api)
 
 **Set Up**
-**Using Docker**
+**Docker quick start**
+
 Have docker installed and all settings configured so your terminal can run docker commands.
 
 [Download docker](https://www.docker.com/products/docker-desktop/)
@@ -28,7 +29,7 @@ Have docker installed and all settings configured so your terminal can run docke
    ```
    - Frontend: http://localhost:3000
    - Backend API Docs: http://localhost:8000/docs
-   
+
 ### 1. Prerequisites
 
 - [Node.js](https://nodejs.org/en/) (v18 or higher recommended)
