@@ -8,6 +8,27 @@ A social networking / book recommendation app which aims to demonstrate my integ
 - External APIS: [OpenLibrary API](https://openlibrary.org/developers/api)
 
 **Set Up**
+**Using Docker**
+Have docker installed and all settings configured so your terminal can run docker commands.
+
+[Download docker](https://www.docker.com/products/docker-desktop/)
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   cd your-repo
+   ```
+2. Copy the example environment file and add your Neon PostgreSQL URL:
+   ```bash
+   cp .env.example .env
+   ```
+3. Start the application:
+   ```bash
+   docker compose up --build
+   ```
+   - Frontend: http://localhost:3000
+   - Backend API Docs: http://localhost:8000/docs
+   
 ### 1. Prerequisites
 
 - [Node.js](https://nodejs.org/en/) (v18 or higher recommended)
