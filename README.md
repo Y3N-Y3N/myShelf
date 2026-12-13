@@ -8,6 +8,7 @@ A social networking / book recommendation app which aims to demonstrate my integ
 - External APIS: [OpenLibrary API](https://openlibrary.org/developers/api)
 
 **Set Up**
+
 **Docker quick start**
 
 Have docker installed and all settings configured so your terminal can run docker commands.
